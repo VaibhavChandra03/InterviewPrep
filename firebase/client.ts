@@ -1,4 +1,3 @@
-// Import the functions you need from the SDKs you need
 import { getApp, getApps, initializeApp } from "firebase/app";
 // import { getAnalytics } from "firebase/analytics";
 import { getAuth } from "firebase/auth";
@@ -24,3 +23,26 @@ const app = !getApps().length ? initializeApp(firebaseConfig) : getApp();
 
 export const auth = getAuth(app);
 export const db = getFirestore(app);
+
+// //--------------------------------------------------------
+// // Import the functions you need from the SDKs you need
+// import { initializeApp } from "firebase/app";
+// import { getAnalytics } from "firebase/analytics";
+// // TODO: Add SDKs for Firebase products that you want to use
+// // https://firebase.google.com/docs/web/setup#available-libraries
+
+// // Your web app's Firebase configuration
+// // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+// const firebaseConfig = {
+//   apiKey: "AIzaSyCfsGFNw3PuQEfqTNtR4Mk-uYtt0d85sjQ",
+//   authDomain: "interviewprep-29108.firebaseapp.com",
+//   projectId: "interviewprep-29108",
+//   storageBucket: "interviewprep-29108.firebasestorage.app",
+//   messagingSenderId: "738905968888",
+//   appId: "1:738905968888:web:90678b4864287d0dbbab0d",
+//   measurementId: "G-QJS91TKK5V"
+// };
+
+// // Initialize Firebase
+// const app = initializeApp(firebaseConfig);
+// const analytics = getAnalytics(app);
